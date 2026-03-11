@@ -1,0 +1,13 @@
+{
+  "name": "first-project",
+  "version": "1.0.0",
+  "description": "primeiro projeto nodeJS",
+  "license": "ISC",
+  "author": "Rafael Machado",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "penes": "echo \"DOU A BUNDA\" && exit 1"
+  }
+}
